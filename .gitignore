@@ -1,0 +1,54 @@
+# ---------- Build-Ausgaben (.NET) ----------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+[Ll]og/
+[Ll]ogs/
+*.dll
+*.exe
+*.pdb
+
+# ---------- NuGet ----------
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# ---------- Visual Studio / Rider / VS Code ----------
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ---------- Test- und Analyseausgaben ----------
+TestResults/
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+
+# ---------- Zertifikate / Schlüssel ----------
+# Zertifikate und private Schlüssel gehören nicht ins Repository.
+# Wer das Projekt klont, muss server.p12 selbst erzeugen (siehe openssl.cnf).
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# ---------- Betriebssystem ----------
+.DS_Store
+Thumbs.db
+desktop.ini
